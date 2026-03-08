@@ -8,10 +8,6 @@
 
 - [ ] Trong room có thể thực hiện update __`ảnh cccd, số cccd, SĐT`__ của người thuê phòng.
 
-- [ ] Cập nhật thêm số điện của tháng cũ, số điện của tháng mới.
-      
-  ⇒ Confirm lại việc điền chỉ số điện và nước tại màn hình tạo hoá đơn.
-
 - [ ] Bỏ input tầng của building.
 
 - [ ] Cập nhật hiển thị phân cách đơn vị của số khi nhập input.
