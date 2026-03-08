@@ -20,4 +20,4 @@
 >   - Trong trang có lọc theo building.
 - [ ] Confirm lại với Vi về việc __`Khi tạo nhà có thể sửa được tên phòng, giá phòng`__
 ⇒ Chỉnh sửa lại dialog create building thành create building page. Trong đó có thể nhập tên building, địa chỉ và hiển thị table create room
-<img width="1080" height="450" alt="image" src="https://github.com/user-attachments/assets/70a8fcb6-ba63-4b04-b88c-870d8491e00b" />
+<img width="1409" height="709" alt="image" src="https://github.com/user-attachments/assets/4e76de61-06bc-4e11-9131-868e5cbd57df" />
