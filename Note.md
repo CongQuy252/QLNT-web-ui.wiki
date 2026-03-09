@@ -1,8 +1,8 @@
 ### # 09/03/2026
-- [ ] Cập nhật giá nước __`(theo người / theo khối nước sử dụng)`__ + Chỉnh sửa lại dialog create building thành create building page. Trong đó có thể nhập tên building, địa chỉ và hiển thị table create room + Bỏ input tầng của building.
+- [Đang bắt đầu tạo giao diện] Cập nhật giá nước __`(theo người / theo khối nước sử dụng)`__ + Chỉnh sửa lại dialog create building thành create building page. Trong đó có thể nhập tên building, địa chỉ và hiển thị table create room + Bỏ input tầng của building.
   > Path: /buildings/create
 
-- [ ] Trong room có thể thực hiện update __`ảnh cccd, số cccd, SĐT`__ của người thuê phòng.
+- [Đang thực hiện cập nhật] Trong room có thể thực hiện update __`ảnh cccd, số cccd, SĐT`__ của người thuê phòng.
 
 - [ ] Tạo trang thống kê: 
   - Chia làm 2 tab: 
