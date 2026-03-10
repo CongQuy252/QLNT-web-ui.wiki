@@ -1,3 +1,6 @@
+### # 10/03/2026
+- [Đang hoàn thành, chuẩn bị test] Trong room có thể thực hiện update __`ảnh cccd, số cccd, SĐT`__ của người thuê phòng. - Thêm event xem thông tin khi click vào tên tenant
+
 ### # 09/03/2026
 - [Đang bắt đầu tạo giao diện] Cập nhật giá nước __`(theo người / theo khối nước sử dụng)`__ + Chỉnh sửa lại dialog create building thành create building page. Trong đó có thể nhập tên building, địa chỉ và hiển thị table create room + Bỏ input tầng của building.
   > Path: /buildings/create
