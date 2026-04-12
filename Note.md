@@ -3,6 +3,14 @@
 
 - [ **Đang coding** _ [v1/quync/fix_mobile_ui](https://github.com/CongQuy252/QLNT-web-ui/tree/v1/quync/fix_mobile_ui)] Xoá `phí internet`, thay đổi `phí dịch vụ` thành `phí sinh hoạt`.  
 
+- [ **Đang coding**, Mới xoá menu ` Quản lý người thuê`] Xoá `Quản lý người thuê` khỏi menu. Thêm quản lý user
+> ```
+> Trong quản lý user sẽ có: 
+> ① Tạo user
+> ② Chỉnh sửa quyền hạn (Các toà nhà mà user sẽ quản lý)
+> ③ Chỉnh sửa thao tác (Đối với các toà nhà đó, user sẽ được làm gì, Được truy cập vào trang nào)
+> ```
+
 - [ **Đang coding** _ [v1/quync/fix_mobile_ui](https://github.com/CongQuy252/QLNT-web-ui/tree/v1/quync/fix_mobile_ui)| ① Đã coding xong, đang chờ test | ② Đang coding] Cập nhật code cho phần `Chỉnh sửa rooms`  
 > ```
 > ① Cập nhật model cho tenant  
