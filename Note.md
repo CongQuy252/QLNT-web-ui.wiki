@@ -18,3 +18,11 @@
 > ① Phân quyền cho user quản lí từng toà đã được chọn.  
 > ② Có thể phân quyền cho từng user có thể có quyền `update`, `create`, `view`, `delete` 
 > ``` 
+
+- [ **Chưa làm** ] Cập nhật lại dialog `Chi phí`
+> ```
+> - Cập nhật lại: 
+>   + Trong 1 dialog, bao gồm Tiền diện, Tiền nước, Tiền thuê nhà, Tiền sinh hoạt, Khoản chi khác.
+>   + Công thức: Doanh thu - Chi phí.
+>   + Bỏ `dropdown` Danh mục.
+> ```
