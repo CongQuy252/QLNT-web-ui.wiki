@@ -1,9 +1,9 @@
 ### # 12/04/2026
-- [ **Đã coding xong, đang chờ test** _ `v1/quync/fix-building` ] Cập nhật khi chọn `status` tại trang `buildings` thì thực hiện di chuyển sang trang `rooms` và lọc theo `buildingId` và status đã chọn.  
+- [ **Đã coding xong, đang chờ test** _ [v1/quync/fix-building](https://github.com/CongQuy252/QLNT-web-ui/tree/v1/quync/fix-building) ] Cập nhật khi chọn `status` tại trang `buildings` thì thực hiện di chuyển sang trang `rooms` và lọc theo `buildingId` và status đã chọn.  
 
-- [ **Đang coding** _ `v1/quync/fix_mobile_ui`] Xoá `phí internet`, thay đổi `phí dịch vụ` thành `phí sinh hoạt`.  
+- [ **Đang coding** _ [v1/quync/fix_mobile_ui](https://github.com/CongQuy252/QLNT-web-ui/tree/v1/quync/fix_mobile_ui)] Xoá `phí internet`, thay đổi `phí dịch vụ` thành `phí sinh hoạt`.  
 
-- [ **Đang coding** _ `v1/quync/fix_mobile_ui`| ① Đã coding xong, đang chờ test | ② Đang coding] Cập nhật code cho phần `Chỉnh sửa rooms`  
+- [ **Đang coding** _ [v1/quync/fix_mobile_ui](https://github.com/CongQuy252/QLNT-web-ui/tree/v1/quync/fix_mobile_ui)| ① Đã coding xong, đang chờ test | ② Đang coding] Cập nhật code cho phần `Chỉnh sửa rooms`  
 > ```
 > ① Cập nhật model cho tenant  
 >  - Có nhiều tenant trong 1 room  
